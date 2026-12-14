@@ -1,9 +1,8 @@
 {
   "machines": {
     "baa5e3b3e26211a1e20633816078f3a09d88272f80bcae4372ec83092643e6c8": "office-1",
-    "106419f3e674c9daa7238a9819818e91b864dfd564667155ae07a3cc8ccdee20": "Ella-1",
-    "4cf02e1d5c1ba9efbffd36e5aca0dfa9e2d612045021aa84a90bb1afb7e58ea0": "LIORmini"
+    "106419f3e674c9daa7238a9819818e91b864dfd564667155ae07a3cc8ccdee20": "Ella-1"
   },
-  "issued": "2026-12-14T12:52:31.555355+00:00",
-  "sig": "sX0vpCE7z5jvXNJP3cobB/h7KkEl/biNKETMapy+aRhoKUNIE9UeYg2UhciDmS6HdI81z3kSYwlE8iDrF1XtCQ=="
+  "issued": "2026-12-14T15:31:20.930552+00:00",
+  "sig": "CLjbYK7gDMEyBol+63zbmrunCPMbaPimyx8KZYSZnNuZThMzE5xiJuFKxlAqdWGjpHbJLrZGB/Tua76IRk1TDA=="
 }
