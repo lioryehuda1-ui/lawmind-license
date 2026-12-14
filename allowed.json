@@ -1,8 +1,9 @@
 {
   "machines": {
     "baa5e3b3e26211a1e20633816078f3a09d88272f80bcae4372ec83092643e6c8": "office-1",
-    "106419f3e674c9daa7238a9819818e91b864dfd564667155ae07a3cc8ccdee20": "Ella-1"
+    "106419f3e674c9daa7238a9819818e91b864dfd564667155ae07a3cc8ccdee20": "Ella-1",
+    "4cf02e1d5c1ba9efbffd36e5aca0dfa9e2d612045021aa84a90bb1afb7e58ea0": "lior_mini"
   },
-  "issued": "2026-12-14T12:50:59.267366+00:00",
-  "sig": "80JngxPoaBLw8SZgL1yHfwLBKM/plAL2kly+HlRyq6pHnhmEIKXMwSgOQms0am5UkMWyhg07UxlA5MZsmlSIAw=="
+  "issued": "2026-12-14T12:51:26.440630+00:00",
+  "sig": "eL47dIdQsXnqfwYsYwaLqD9zgesm+QG2cZ3uiR+zslHCMwZ7kaI3PHY8Lwt3rC9OLqJHRfrO4y8D3tTd/DuUCg=="
 }
