@@ -1,0 +1,20 @@
+{
+  "kind": "lawmind-license-freshness-bundle",
+  "schema": 1,
+  "freshness": {
+    "kind": "lawmind-license-freshness",
+    "schema": 1,
+    "issued_at": "2026-12-19T10:09:28+00:00",
+    "list_sha256": "e4b7e6a6a15ea486d6b0770314620de8a04557c54acb6c2c1c07a4e5a321a3e4",
+    "sig": "YkyQtbbvuuwU4TPtk9+IeOXZloCYfT9uhwNBYeqJNtfrD03iBga6bucEKHJEVrs+pr09YP+IlUYMngXVouHlCw=="
+  },
+  "list": {
+    "machines": {
+      "baa5e3b3e26211a1e20633816078f3a09d88272f80bcae4372ec83092643e6c8": "office-1",
+      "106419f3e674c9daa7238a9819818e91b864dfd564667155ae07a3cc8ccdee20": "Ella-1",
+      "4cf02e1d5c1ba9efbffd36e5aca0dfa9e2d612045021aa84a90bb1afb7e58ea0": "LIORMINI"
+    },
+    "issued": "2026-12-14T15:33:48.759691+00:00",
+    "sig": "EY5SMVrJXmPH1djtbBrzsi8zd2eGqPp/3PiS+q/WOK6AsgItfcJ5LggAJX/oX8eADgn2Jr28DZ1LTb4S6+ohBw=="
+  }
+}
